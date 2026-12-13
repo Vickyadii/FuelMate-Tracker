@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kalkulator Estimasi Biaya Trip"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etTripJarak"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="Jarak Tempuh Tujuan (km)"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/etTripKml"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Konsumsi Rata-rata Kendaraan (km/L)"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/etTripHarga"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Harga Bensin per Liter (Rp)"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etTripPenumpang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Jumlah Orang Patungan (Default: 1)"
+            android:inputType="number" />
+
+        <Button
+            android:id="@+id/btnHitungTrip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Hitung Estimasi Biaya" />
+
+        <TextView
+            android:id="@+id/tvTripHasil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:padding="14dp"
+            android:background="#E8F5E9"
+            android:text="Hasil estimasi akan muncul di sini."
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnBackTrip"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Kembali" />
+    </LinearLayout>
+</ScrollView>

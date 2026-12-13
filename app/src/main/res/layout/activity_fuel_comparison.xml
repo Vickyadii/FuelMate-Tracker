@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Komparasi BBM Subsidi vs Non-Subsidi"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="BBM A (Contoh: Pertalite)"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etCompHargaA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Harga per Liter BBM A (Rp)"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etCompKmlA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Konsumsi km/L BBM A"
+            android:inputType="numberDecimal" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="BBM B (Contoh: Pertamax / Shell)"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etCompHargaB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Harga per Liter BBM B (Rp)"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etCompKmlB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Konsumsi km/L BBM B"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/etCompJarakBulanan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Estimasi Jarak Tempuh per Bulan (km)"
+            android:inputType="number" />
+
+        <Button
+            android:id="@+id/btnBandingkanBbm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Hitung Perbandingan Hemat" />
+
+        <TextView
+            android:id="@+id/tvCompHasil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="#E8F5E9"
+            android:padding="14dp"
+            android:text="Klik tombol di atas untuk melihat hasil analisis."
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnBackComp"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Kembali" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvFormTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Catat Pengisian BBM Baru"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvInfoOdoTerakhir"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="12dp"
+            android:text="Odometer terakhir: 0 km" />
+
+        <Spinner
+            android:id="@+id/spDialogJenisBbm"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <EditText
+            android:id="@+id/etDialogOdometer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Angka Odometer Sekarang (km)"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/etDialogTotalBayar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Total Bayar (Rp)"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etDialogHargaPerLiter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Harga BBM per Liter (Rp)"
+            android:inputType="number" />
+
+        <TextView
+            android:id="@+id/tvPreviewKalkulasi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Estimasi Volume: 0.00 Liter | Selisih Jarak: 0 km"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etDialogTanggal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:focusable="false"
+            android:hint="Tanggal Pengisian" />
+
+        <EditText
+            android:id="@+id/etDialogCatatan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Catatan SPBU (Opsional)" />
+
+        <Button
+            android:id="@+id/btnSimpanBbm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Simpan Data BBM" />
+
+        <Button
+            android:id="@+id/btnBatalBbm"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Batal" />
+    </LinearLayout>
+</ScrollView>
